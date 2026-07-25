@@ -1,0 +1,3 @@
+Generated from: icon-only-differrent-shapes/512_512/SVG/blue 2.svg
+This is a proposed ready-to-use package using the white CloudShots mark on the blue rounded-square background.
+Approve visually before deploying to production.

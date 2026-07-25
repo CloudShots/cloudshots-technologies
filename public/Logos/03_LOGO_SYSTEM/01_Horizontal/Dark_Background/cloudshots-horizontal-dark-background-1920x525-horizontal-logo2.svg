@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1920 525.33">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        letter-spacing: .38em;
+      }
+
+      .cls-5 {
+        letter-spacing: .38em;
+      }
+
+      .cls-6 {
+        letter-spacing: .38em;
+      }
+
+      .cls-7 {
+        letter-spacing: .3em;
+      }
+
+      .cls-8 {
+        letter-spacing: .3em;
+      }
+
+      .cls-9 {
+        letter-spacing: .34em;
+      }
+
+      .cls-10 {
+        letter-spacing: .35em;
+      }
+
+      .cls-11 {
+        letter-spacing: .26em;
+      }
+
+      .cls-12 {
+        letter-spacing: .3em;
+      }
+
+      .cls-13 {
+        letter-spacing: .3em;
+      }
+
+      .cls-14 {
+        letter-spacing: .3em;
+      }
+
+      .cls-15 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-16 {
+        font-size: 116.61px;
+      }
+
+      .cls-16, .cls-17 {
+        fill: #fff;
+        font-family: Satoshi-Bold, Satoshi;
+        font-weight: 700;
+      }
+
+      .cls-18 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-17 {
+        font-size: 55.77px;
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M340.48,129.44c-42.07,3.76-78.98,30.29-96.1,69.08l-18.71.27c-52.41.76-94.49,43.76-96.25,96.21-1.39,41.36,23.73,79.15,62,94.91,11.14,4.59,22.04,6.89,34.36,6.89l63.61.35,29.92-27.76-94.23-.45c-38.7-.12-67.99-35.45-67.37-72.02.65-38.42,30.87-70.32,69.61-70.57l37.28-.24c8.24-35.51,35.37-59.83,69.45-67.23,24.38-5.29,49.04.07,69.05,15.06,13.77,10.32,24.22,22.22,30.67,38.86l29.39-.21c-2.67-9.36-5.84-14.7-9.66-22.44-20.52-37.46-59.87-61.17-102.66-61.17-3.43,0-6.88.15-10.35.46"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-1210.96" y1="-2586.97" x2="-1210.28" y2="-2586.97" gradientTransform="translate(592045.91 -1264242) scale(488.8 -488.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1143c2"/>
+      <stop offset=".3" stop-color="#1143c2"/>
+      <stop offset="1" stop-color="#1862e8"/>
+    </linearGradient>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="358.32 253.81 308.62 303.34 347.32 341.97 464.71 342.01 473.32 350.81 456.58 366.93 340.66 366.91 310.1 397.61 471.32 397.65 517.41 351.39 478.19 312.33 362.87 312.35 352.02 301.27 369.17 284.33 487.18 284.31 517.52 253.76 358.32 253.81"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="-1210.42" y1="-2591.1" x2="-1209.74" y2="-2591.1" gradientTransform="translate(370603.33 -792347.53) scale(305.92 -305.92)" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect width="1920" height="525.33"/>
+    <g>
+      <g>
+        <g class="cls-18">
+          <rect class="cls-3" x="128.03" y="128.98" width="335.13" height="268.17"/>
+        </g>
+        <g class="cls-15">
+          <rect class="cls-2" x="308.62" y="253.76" width="208.91" height="143.89"/>
+        </g>
+      </g>
+      <g>
+        <text class="cls-16" transform="translate(604.41 259.34)"><tspan class="cls-5" x="0" y="0">C</tspan><tspan class="cls-9" x="132.7" y="0">L</tspan><tspan class="cls-6" x="235.44" y="0">O</tspan><tspan class="cls-4" x="371.17" y="0">UDSH</tspan><tspan class="cls-10" x="875.05" y="0">O</tspan><tspan class="cls-4" x="1007.87" y="0">T</tspan><tspan x="1120.87" y="0">S</tspan></text>
+        <text class="cls-17" transform="translate(890.73 350.86)"><tspan class="cls-13" x="0" y="0">T</tspan><tspan class="cls-8" x="49.58" y="0">ECHN</tspan><tspan class="cls-12" x="275.56" y="0">O</tspan><tspan class="cls-11" x="336.08" y="0">L</tspan><tspan class="cls-7" x="380.8" y="0">OG</tspan><tspan class="cls-14" x="501.71" y="0">I</tspan><tspan class="cls-7" x="534.56" y="0">E</tspan><tspan x="584.37" y="0">S</tspan></text>
+      </g>
+    </g>
+    <rect class="cls-1" x="4.43" y="218.82" width="123.61" height="123.61"/>
+    <rect class="cls-1" x="291.86" y="5.11" width="123.61" height="123.61"/>
+    <rect class="cls-1" x="247.54" y="398.2" width="123.61" height="123.61"/>
+    <rect class="cls-1" x="1680.73" y="5.11" width="123.61" height="123.61"/>
+    <rect class="cls-1" x="1636.41" y="398.2" width="123.61" height="123.61"/>
+    <rect class="cls-1" x="1790.7" y="210.03" width="123.61" height="123.61"/>
+  </g>
+</svg>

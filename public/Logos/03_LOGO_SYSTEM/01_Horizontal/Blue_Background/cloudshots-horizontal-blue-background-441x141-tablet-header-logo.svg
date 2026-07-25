@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440.69 140.69">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+        stroke: url(#linear-gradient-2);
+        stroke-miterlimit: 10;
+        stroke-width: .69px;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        isolation: isolate;
+      }
+
+      .cls-10 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-11, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        fill: #fff;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9 {
+        font-family: Satoshi-Bold, Satoshi;
+        font-weight: 700;
+      }
+
+      .cls-3, .cls-8, .cls-9 {
+        font-size: 13px;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-7 {
+        font-size: 27.18px;
+      }
+
+      .cls-5 {
+        letter-spacing: .4em;
+      }
+
+      .cls-6 {
+        letter-spacing: .4em;
+      }
+
+      .cls-7 {
+        letter-spacing: .3em;
+      }
+
+      .cls-8 {
+        letter-spacing: .3em;
+      }
+
+      .cls-9 {
+        letter-spacing: .3em;
+      }
+
+      .cls-12 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1=".34" y1="70.34" x2="440.34" y2="70.34" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#063db6"/>
+      <stop offset="1" stop-color="#055adf"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" x2="440.69" xlink:href="#linear-gradient"/>
+    <clipPath id="clippath">
+      <path class="cls-11" d="M78.16,39.13c-9.8.86-18.41,7.06-22.39,16.11l-4.35.06c-12.25.17-22.05,10.2-22.48,22.42-.32,9.65,5.53,18.44,14.47,22.13,2.59,1.07,5.13,1.61,8.01,1.61l14.84.09,6.97-6.48-21.96-.12c-9.02,0-15.85-8.27-15.71-16.8.14-8.96,7.2-16.4,16.22-16.45l8.7-.06c1.93-8.27,8.24-13.95,16.2-15.68,5.68-1.24,11.44,0,16.11,3.52,3.2,2.39,5.65,5.19,7.15,9.05l6.86-.06c-.63-2.19-1.35-3.43-2.25-5.24-4.84-8.67-14.01-14.21-23.98-14.21s-1.61.03-2.42.12Z"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <polygon class="cls-11" points="82.31 68.13 70.73 79.68 79.75 88.67 107.12 88.67 109.14 90.72 105.22 94.49 78.19 94.49 71.07 101.64 108.65 101.67 119.4 90.86 110.27 81.76 83.38 81.76 80.84 79.19 84.85 75.24 112.37 75.24 119.43 68.1 82.31 68.13"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-1" x=".34" y=".34" width="440" height="140"/>
+    <g id="uuid-0420f638-f363-44ba-9e97-96796a4f6e86" data-name="Layer 1-2">
+      <g>
+        <g>
+          <g>
+            <path class="cls-11" d="M78.16,39.13c-9.8.86-18.41,7.06-22.39,16.11l-4.35.06c-12.25.17-22.05,10.2-22.48,22.42-.32,9.65,5.53,18.44,14.47,22.13,2.59,1.07,5.13,1.61,8.01,1.61l14.84.09,6.97-6.48-21.96-.12c-9.02,0-15.85-8.27-15.71-16.8.14-8.96,7.2-16.4,16.22-16.45l8.7-.06c1.93-8.27,8.24-13.95,16.2-15.68,5.68-1.24,11.44,0,16.11,3.52,3.2,2.39,5.65,5.19,7.15,9.05l6.86-.06c-.63-2.19-1.35-3.43-2.25-5.24-4.84-8.67-14.01-14.21-23.98-14.21s-1.61.03-2.42.12Z"/>
+            <g class="cls-12">
+              <rect class="cls-11" x="28.63" y="39.02" width="78.12" height="62.51"/>
+            </g>
+          </g>
+          <g>
+            <polygon class="cls-11" points="82.31 68.13 70.73 79.68 79.75 88.67 107.12 88.67 109.14 90.72 105.22 94.49 78.19 94.49 71.07 101.64 108.65 101.67 119.4 90.86 110.27 81.76 83.38 81.76 80.84 79.19 84.85 75.24 112.37 75.24 119.43 68.1 82.31 68.13"/>
+            <g class="cls-10">
+              <rect class="cls-11" x="70.73" y="68.1" width="48.7" height="33.54"/>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g class="cls-2">
+            <g class="cls-2">
+              <text class="cls-5" transform="translate(134.38 69.42)"><tspan x="0" y="0">C</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-7" transform="translate(165.3 69.42)"><tspan x="0" y="0">L</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-6" transform="translate(189.28 69.42)"><tspan x="0" y="0">O</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-6" transform="translate(220.92 69.42)"><tspan x="0" y="0">UDSH</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-7" transform="translate(338.38 69.42)"><tspan x="0" y="0">O</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-6" transform="translate(369.33 69.42)"><tspan x="0" y="0">T</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-4" transform="translate(395.67 69.42)"><tspan x="0" y="0">S</tspan></text>
+            </g>
+          </g>
+          <g class="cls-2">
+            <g class="cls-2">
+              <text class="cls-9" transform="translate(201.12 90.75)"><tspan x="0" y="0">T</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-8" transform="translate(212.68 90.75)"><tspan x="0" y="0">ECHN</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-8" transform="translate(265.36 90.75)"><tspan x="0" y="0">O</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-9" transform="translate(279.48 90.75)"><tspan x="0" y="0">L</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-8" transform="translate(289.91 90.75)"><tspan x="0" y="0">OG</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-9" transform="translate(318.09 90.75)"><tspan x="0" y="0">I</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-8" transform="translate(325.76 90.75)"><tspan x="0" y="0">E</tspan></text>
+            </g>
+            <g class="cls-2">
+              <text class="cls-3" transform="translate(337.37 90.75)"><tspan x="0" y="0">S</tspan></text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

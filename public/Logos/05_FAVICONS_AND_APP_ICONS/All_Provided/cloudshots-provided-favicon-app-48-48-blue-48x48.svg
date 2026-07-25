@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48.13 48.13">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+        stroke: url(#linear-gradient-2);
+        stroke-miterlimit: 10;
+        stroke-width: .13px;
+      }
+
+      .cls-3 {
+        font-size: 2.1px;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        fill: #fff;
+      }
+
+      .cls-3, .cls-5 {
+        font-family: Satoshi-Bold, Satoshi;
+        font-weight: 700;
+      }
+
+      .cls-6 {
+        letter-spacing: .38em;
+      }
+
+      .cls-7 {
+        letter-spacing: .38em;
+      }
+
+      .cls-8 {
+        letter-spacing: .3em;
+      }
+
+      .cls-9 {
+        letter-spacing: .34em;
+      }
+
+      .cls-10 {
+        letter-spacing: .35em;
+      }
+
+      .cls-11 {
+        letter-spacing: .26em;
+      }
+
+      .cls-12 {
+        letter-spacing: .3em;
+      }
+
+      .cls-13 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-14 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        font-size: 4.39px;
+      }
+
+      .cls-15 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1=".07" y1="24.07" x2="48.07" y2="24.07" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#063db6"/>
+      <stop offset="1" stop-color="#055adf"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" x2="48.13" xlink:href="#linear-gradient"/>
+    <clipPath id="clippath">
+      <path class="cls-4" d="M25.84,4.42c-4.42.39-8.29,3.18-10.09,7.25l-1.96.03c-5.5.08-9.92,4.6-10.11,10.1-.15,4.34,2.49,8.31,6.51,9.97,1.17.48,2.31.72,3.61.72l6.68.04,3.14-2.91-9.89-.05c-4.06-.01-7.14-3.72-7.07-7.56.07-4.03,3.24-7.38,7.31-7.41l3.92-.03c.87-3.73,3.71-6.28,7.29-7.06,2.56-.56,5.15,0,7.25,1.58,1.45,1.08,2.54,2.33,3.22,4.08l3.09-.02c-.28-.98-.61-1.54-1.01-2.36-2.15-3.93-6.29-6.42-10.78-6.42-.36,0-.72.02-1.09.05"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="27.8 17.59 22.58 22.79 26.65 26.84 38.97 26.85 39.88 27.77 38.12 29.46 25.95 29.46 22.74 32.69 39.67 32.69 44.51 27.83 40.39 23.73 28.28 23.73 27.14 22.57 28.94 20.79 41.33 20.79 44.52 17.58 27.8 17.59"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <rect class="cls-2" x=".07" y=".07" width="48" height="48"/>
+    <g>
+      <g>
+        <path class="cls-4" d="M25.84,4.42c-4.42.39-8.29,3.18-10.09,7.25l-1.96.03c-5.5.08-9.92,4.6-10.11,10.1-.15,4.34,2.49,8.31,6.51,9.97,1.17.48,2.31.72,3.61.72l6.68.04,3.14-2.91-9.89-.05c-4.06-.01-7.14-3.72-7.07-7.56.07-4.03,3.24-7.38,7.31-7.41l3.92-.03c.87-3.73,3.71-6.28,7.29-7.06,2.56-.56,5.15,0,7.25,1.58,1.45,1.08,2.54,2.33,3.22,4.08l3.09-.02c-.28-.98-.61-1.54-1.01-2.36-2.15-3.93-6.29-6.42-10.78-6.42-.36,0-.72.02-1.09.05"/>
+        <g class="cls-15">
+          <rect class="cls-4" x="3.53" y="4.37" width="35.19" height="28.16"/>
+        </g>
+      </g>
+      <g class="cls-13">
+        <rect class="cls-4" x="22.58" y="17.58" width="21.94" height="15.11"/>
+      </g>
+      <text class="cls-5" transform="translate(1.66 39.8)"><tspan class="cls-6" x="0" y="0">C</tspan><tspan class="cls-9" x="5" y="0">L</tspan><tspan class="cls-7" x="8.87" y="0">OUDSH</tspan><tspan class="cls-10" x="32.95" y="0">O</tspan><tspan class="cls-6" x="37.96" y="0">T</tspan><tspan class="cls-14" x="42.21" y="0">S</tspan></text>
+      <text class="cls-3" transform="translate(12.45 43.25)"><tspan class="cls-12" x="0" y="0">TECHNO</tspan><tspan class="cls-11" x="12.65" y="0">L</tspan><tspan class="cls-8" x="14.34" y="0">OGIE</tspan><tspan x="22.01" y="0">S</tspan></text>
+    </g>
+  </g>
+</svg>

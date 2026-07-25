@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M17.06,6.64c-2.94.26-5.53,2.12-6.73,4.84l-1.31.02c-3.67.05-6.61,3.06-6.74,6.73-.1,2.9,1.66,5.54,4.34,6.64.78.32,1.54.48,2.4.48l4.45.02,2.09-1.94-6.6-.03c-2.71,0-4.76-2.48-4.72-5.04.05-2.69,2.16-4.92,4.87-4.94l2.61-.02c.58-2.49,2.48-4.19,4.86-4.71,1.71-.37,3.43,0,4.83,1.05.96.72,1.7,1.56,2.15,2.72h2.06c-.19-.67-.41-1.04-.68-1.59-1.44-2.62-4.19-4.28-7.19-4.28-.24,0-.48.01-.72.03"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="1262.37" y1="-1886.81" x2="1262.41" y2="-1886.81" gradientTransform="translate(-617039.63 -922254.75) scale(488.8 -488.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1143c2"/>
+      <stop offset=".3" stop-color="#1143c2"/>
+      <stop offset="1" stop-color="#1862e8"/>
+    </linearGradient>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="18.37 15.41 14.89 18.88 17.6 21.58 25.82 21.59 26.42 22.2 25.25 23.33 17.13 23.33 14.99 25.48 26.28 25.48 29.5 22.24 26.76 19.51 18.69 19.51 17.93 18.74 19.13 17.55 27.39 17.55 29.51 15.41 18.37 15.41"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="1259.17" y1="-1889.6" x2="1259.22" y2="-1889.6" gradientTransform="translate(-385193.03 -578048.63) scale(305.92 -305.92)" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect x="0" y="0" width="32" height="32" rx="16" ry="16"/>
+    <g>
+      <g class="cls-5">
+        <rect class="cls-3" x="2.19" y="6.6" width="23.46" height="18.77"/>
+      </g>
+      <g class="cls-4">
+        <rect class="cls-2" x="14.89" y="15.41" width="14.62" height="10.07"/>
+      </g>
+    </g>
+  </g>
+</svg>

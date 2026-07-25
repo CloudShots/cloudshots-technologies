@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        letter-spacing: .38em;
+      }
+
+      .cls-5 {
+        letter-spacing: .38em;
+      }
+
+      .cls-6 {
+        letter-spacing: .38em;
+      }
+
+      .cls-7 {
+        letter-spacing: .3em;
+      }
+
+      .cls-8 {
+        letter-spacing: .3em;
+      }
+
+      .cls-9 {
+        letter-spacing: .3em;
+      }
+
+      .cls-10 {
+        letter-spacing: .34em;
+      }
+
+      .cls-11 {
+        letter-spacing: .35em;
+      }
+
+      .cls-12 {
+        letter-spacing: .26em;
+      }
+
+      .cls-13 {
+        letter-spacing: .3em;
+      }
+
+      .cls-14 {
+        letter-spacing: .3em;
+      }
+
+      .cls-15 {
+        font-size: 53.94px;
+      }
+
+      .cls-15, .cls-16 {
+        fill: #fff;
+        font-family: Satoshi-Bold, Satoshi;
+        font-weight: 700;
+      }
+
+      .cls-17 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-16 {
+        font-size: 31.5px;
+      }
+
+      .cls-18 {
+        letter-spacing: 0em;
+      }
+
+      .cls-19 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M621.69,73.09c-54.24,4.85-101.83,39.06-123.9,89.06l-24.12.35c-67.57.98-121.82,56.42-124.09,124.04-1.79,53.33,30.59,102.04,79.93,122.37,14.37,5.92,28.42,8.89,44.29,8.89l82.01.45,38.57-35.79-121.48-.59c-49.9-.15-87.66-45.7-86.86-92.86.84-49.53,39.8-90.66,89.75-90.98l48.07-.31c10.63-45.79,45.6-77.13,89.54-86.68,31.43-6.82,63.23.09,89.03,19.42,17.75,13.3,31.23,28.64,39.54,50.1l37.89-.27c-3.45-12.07-7.54-18.95-12.46-28.93-26.45-48.29-77.19-78.87-132.36-78.87-4.43,0-8.87.2-13.35.6"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="1996.24" y1="855.98" x2="1997.12" y2="855.98" gradientTransform="translate(-975408.85 418648.97) scale(488.8 -488.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1143c2"/>
+      <stop offset=".3" stop-color="#1143c2"/>
+      <stop offset="1" stop-color="#1862e8"/>
+    </linearGradient>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="645.76 234.74 581.67 298.59 631.57 348.4 782.91 348.44 794.02 359.79 772.44 380.57 622.99 380.55 583.58 420.13 791.45 420.18 850.86 360.53 800.3 310.18 651.63 310.21 637.63 295.92 659.74 274.08 811.88 274.06 851.01 234.66 645.76 234.74"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="1993.29" y1="856.01" x2="1994.17" y2="856.01" gradientTransform="translate(-609208.73 262199.66) scale(305.92 -305.92)" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect width="1200" height="630"/>
+    <g>
+      <g class="cls-19">
+        <rect class="cls-3" x="347.78" y="72.5" width="432.07" height="345.75"/>
+      </g>
+      <g class="cls-17">
+        <rect class="cls-2" x="581.67" y="234.66" width="269.34" height="185.52"/>
+      </g>
+      <text class="cls-15" transform="translate(324.78 507.47)"><tspan class="cls-4" x="0" y="0">C</tspan><tspan class="cls-10" x="61.39" y="0">L</tspan><tspan class="cls-6" x="108.91" y="0">O</tspan><tspan class="cls-4" x="171.7" y="0">UDSH</tspan><tspan class="cls-11" x="404.8" y="0">O</tspan><tspan class="cls-5" x="466.24" y="0">T</tspan><tspan class="cls-18" x="518.51" y="0">S</tspan></text>
+      <text class="cls-16" transform="translate(425.63 549.82)"><tspan class="cls-13" x="0" y="0">T</tspan><tspan class="cls-8" x="28.01" y="0">ECHN</tspan><tspan class="cls-13" x="155.65" y="0">O</tspan><tspan class="cls-12" x="189.83" y="0">L</tspan><tspan class="cls-7" x="215.1" y="0">OG</tspan><tspan class="cls-14" x="283.4" y="0">I</tspan><tspan class="cls-9" x="301.95" y="0">E</tspan><tspan x="330.08" y="0">S</tspan></text>
+    </g>
+  </g>
+</svg>

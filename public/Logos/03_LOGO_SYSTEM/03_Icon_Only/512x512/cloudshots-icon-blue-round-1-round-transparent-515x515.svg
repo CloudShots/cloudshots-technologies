@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 515 515">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-2 {
+        stroke: url(#linear-gradient);
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-6 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0" y1="257.5" x2="515" y2="257.5" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#063db6"/>
+      <stop offset="1" stop-color="#055adf"/>
+    </linearGradient>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M275.69,110.49c-46.03,4.12-86.41,33.14-105.14,75.57l-20.47.3c-57.34.83-103.37,47.88-105.3,105.26-1.52,45.25,25.96,86.59,67.83,103.84,12.19,5.02,24.12,7.54,37.59,7.54l69.59.38,32.73-30.37-103.09-.5c-42.34-.13-74.39-38.78-73.7-78.8.72-42.03,33.78-76.93,76.16-77.2l40.79-.26c9.02-38.85,38.7-65.46,75.98-73.55,26.67-5.79,53.66.08,75.55,16.48,15.07,11.29,26.5,24.31,33.55,42.52l32.15-.23c-2.92-10.24-6.39-16.08-10.57-24.55-22.45-40.98-65.5-66.92-112.32-66.93-3.76,0-7.53.17-11.33.51"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="-62.22" y1="-11.75" x2="-61.47" y2="-11.75" gradientTransform="translate(30458.17 -5488.84) scale(488.8 -488.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1143c2"/>
+      <stop offset=".3" stop-color="#1143c2"/>
+      <stop offset="1" stop-color="#1862e8"/>
+    </linearGradient>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="296.11 247.66 241.73 301.84 284.07 344.11 412.5 344.14 421.93 353.77 403.61 371.41 276.79 371.39 243.35 404.97 419.74 405.02 470.16 354.4 427.26 311.68 301.09 311.7 289.21 299.58 307.97 281.04 437.08 281.03 470.28 247.59 296.11 247.66"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-3" x1="-63.14" y1="-12.76" x2="-62.39" y2="-12.76" gradientTransform="translate(19556.23 -3577.12) scale(305.92 -305.92)" xlink:href="#linear-gradient-2"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-2" x="1.5" y="1.5" width="512" height="512" rx="256" ry="256"/>
+    <g>
+      <g class="cls-6">
+        <rect class="cls-4" x="43.26" y="109.98" width="366.64" height="293.39"/>
+      </g>
+      <g class="cls-5">
+        <rect class="cls-3" x="241.73" y="247.59" width="228.55" height="157.43"/>
+      </g>
+    </g>
+  </g>
+</svg>

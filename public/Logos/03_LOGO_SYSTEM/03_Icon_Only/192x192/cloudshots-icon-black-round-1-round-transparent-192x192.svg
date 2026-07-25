@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 192 192">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="cls-1" d="M102.14,46.39c-15.53,1.39-29.16,11.18-35.48,25.5l-6.91.1c-19.35.28-34.88,16.16-35.53,35.52-.51,15.27,8.76,29.22,22.89,35.04,4.11,1.69,8.14,2.54,12.68,2.55l23.48.13,11.04-10.25-34.78-.17c-14.29-.04-25.1-13.09-24.87-26.59.24-14.18,11.4-25.96,25.7-26.05l13.76-.09c3.04-13.11,13.06-22.09,25.64-24.82,9-1.95,18.11.03,25.49,5.56,5.08,3.81,8.94,8.2,11.32,14.35l10.85-.08c-.99-3.45-2.16-5.43-3.57-8.28-7.57-13.83-22.1-22.58-37.9-22.58-1.27,0-2.54.06-3.82.17"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="865" y1="-786.51" x2="865.25" y2="-786.51" gradientTransform="translate(-422787.54 -384347.72) scale(488.8 -488.8)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1143c2"/>
+      <stop offset=".3" stop-color="#1143c2"/>
+      <stop offset="1" stop-color="#1862e8"/>
+    </linearGradient>
+    <clipPath id="clippath-1">
+      <polygon class="cls-1" points="109.03 92.68 90.68 110.96 104.97 125.22 148.3 125.24 151.48 128.48 145.3 134.44 102.51 134.43 91.22 145.76 150.74 145.78 167.76 128.7 153.28 114.28 110.71 114.29 106.7 110.2 113.03 103.94 156.6 103.94 167.8 92.66 109.03 92.68"/>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="862.5" y1="-788.11" x2="862.75" y2="-788.11" gradientTransform="translate(-263766.53 -240980.83) scale(305.92 -305.92)" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect x="0" y="0" width="192" height="192" rx="96" ry="96"/>
+    <g>
+      <g class="cls-5">
+        <rect class="cls-3" x="23.71" y="46.22" width="123.72" height="99"/>
+      </g>
+      <g class="cls-4">
+        <rect class="cls-2" x="90.68" y="92.66" width="77.12" height="53.12"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+# CloudShots Technologies
+
+> CloudShots Technologies is an enterprise IT firm delivering telecom connectivity, cloud & data centre solutions, managed IT services, Cisco lifecycle asset management, cyber security, and backup & disaster recovery for enterprises across India (Tier 1 & Tier 2 cities) and globally (USA, Canada, Europe, Germany, Australia, and Asia).
+
+## Company
+
+- Name: CloudShots Technologies
+- Website: https://cloudshots.co.in
+- Address: 88/26, Thavarekere Main Road, BTM 1st Stage, Bangalore – 560029, Karnataka, India
+- Phone: +91 9342427054
+- Email: mgajendrakumar856@gmail.com
+- Target markets: PAN India (Tier 1 & Tier 2), USA, Canada, Europe, Australia, Germany, Asia
+- Compliance: ISO 27001 aligned, GDPR aligned
+
+## Core Services
+
+- **Telecom Enterprise Connectivity (Voice & Data)**: Carrier-grade SD-WAN, MPLS, dedicated internet access, enterprise SIP voice, and redundant last-mile connectivity engineered for low latency and high throughput.
+- **Cloud Services & Data Centre Solutions**: Hybrid and multi-cloud architecture, colocation, managed data centre operations, cloud migration, orchestration, and FinOps cost governance across AWS, Azure, and private cloud.
+- **Managed IT Services, Networking, Hardware & Cisco Products**: End-to-end managed services and full Cisco lifecycle asset management — procurement, deployment, patching, and retirement — backed by a 24/7 Network Operations Centre (NOC).
+- **Cyber Security & ITeS Compliance**: Zero-trust security frameworks, SOC monitoring, threat detection and response, and continuous compliance for ISO 27001, GDPR, and industry mandates.
+- **Backup and Disaster Recovery**: Business-continuity engineering with immutable backups, multi-site replication, automated failover, and tested RTO/RPO targets protecting against outages and ransomware.
+
+## Key Facts
+
+- Service-level agreements up to 99.99% availability with financially backed uptime credits.
+- 24/7 NOC monitoring across 6+ global regions.
+- Complimentary enterprise infrastructure audit with a prioritized remediation roadmap delivered within five business days.
+- Typical disaster recovery targets: RTO under one hour, RPO in minutes.
+
+## Primary Actions
+
+- Request an Enterprise Audit: https://cloudshots.co.in/#contact
+- View Services: https://cloudshots.co.in/#services
+- Read Technical FAQ: https://cloudshots.co.in/#faq
+
+## Contact
+
+For enterprise sales and infrastructure audits, contact CloudShots Technologies at +91 9342427054 or mgajendrakumar856@gmail.com.

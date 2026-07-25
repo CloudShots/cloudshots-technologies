@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1922.67 526.86">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: .38em;
+      }
+
+      .cls-2 {
+        letter-spacing: .38em;
+      }
+
+      .cls-3 {
+        letter-spacing: .38em;
+      }
+
+      .cls-4 {
+        letter-spacing: .3em;
+      }
+
+      .cls-5 {
+        letter-spacing: .3em;
+      }
+
+      .cls-6 {
+        letter-spacing: .34em;
+      }
+
+      .cls-7 {
+        letter-spacing: .35em;
+      }
+
+      .cls-8 {
+        letter-spacing: .26em;
+      }
+
+      .cls-9 {
+        letter-spacing: .3em;
+      }
+
+      .cls-10 {
+        letter-spacing: .3em;
+      }
+
+      .cls-11 {
+        letter-spacing: .3em;
+      }
+
+      .cls-12 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-13, .cls-14, .cls-15 {
+        fill: #fff;
+      }
+
+      .cls-14 {
+        font-size: 116.61px;
+      }
+
+      .cls-14, .cls-15 {
+        font-family: Satoshi-Bold, Satoshi;
+        font-weight: 700;
+      }
+
+      .cls-16 {
+        fill: url(#linear-gradient);
+        stroke: url(#linear-gradient-2);
+        stroke-miterlimit: 10;
+        stroke-width: 2.78px;
+      }
+
+      .cls-17 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-15 {
+        font-size: 55.77px;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="1.39" y1="263.43" x2="1921.28" y2="263.43" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#063db6"/>
+      <stop offset="1" stop-color="#055adf"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0" x2="1922.67" xlink:href="#linear-gradient"/>
+    <clipPath id="clippath">
+      <path class="cls-13" d="M342.44,137.49c-42.07,3.76-78.98,30.29-96.1,69.08l-18.71.27c-52.41.76-94.49,43.76-96.25,96.21-1.39,41.36,23.73,79.15,62,94.91,11.14,4.59,22.04,6.89,34.36,6.89l63.61.35,29.92-27.76-94.23-.45c-38.7-.12-67.99-35.45-67.37-72.02.65-38.42,30.87-70.32,69.61-70.57l37.28-.24c8.24-35.51,35.37-59.83,69.45-67.23,24.38-5.29,49.04.07,69.05,15.06,13.77,10.32,24.22,22.22,30.67,38.86l29.39-.21c-2.67-9.36-5.84-14.7-9.66-22.44-20.52-37.46-59.87-61.17-102.66-61.17-3.43,0-6.88.15-10.35.46"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <polygon class="cls-13" points="360.29 261.86 310.58 311.39 349.28 350.02 466.67 350.06 475.29 358.86 458.54 374.98 342.63 374.96 312.06 405.66 473.29 405.7 519.37 359.43 480.16 320.38 364.84 320.4 353.98 309.32 371.13 292.38 489.14 292.36 519.49 261.8 360.29 261.86"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-16" x="1.39" y="1.39" width="1919.89" height="524.08"/>
+    <g>
+      <g>
+        <g>
+          <path class="cls-13" d="M342.44,137.49c-42.07,3.76-78.98,30.29-96.1,69.08l-18.71.27c-52.41.76-94.49,43.76-96.25,96.21-1.39,41.36,23.73,79.15,62,94.91,11.14,4.59,22.04,6.89,34.36,6.89l63.61.35,29.92-27.76-94.23-.45c-38.7-.12-67.99-35.45-67.37-72.02.65-38.42,30.87-70.32,69.61-70.57l37.28-.24c8.24-35.51,35.37-59.83,69.45-67.23,24.38-5.29,49.04.07,69.05,15.06,13.77,10.32,24.22,22.22,30.67,38.86l29.39-.21c-2.67-9.36-5.84-14.7-9.66-22.44-20.52-37.46-59.87-61.17-102.66-61.17-3.43,0-6.88.15-10.35.46"/>
+          <g class="cls-17">
+            <rect class="cls-13" x="129.99" y="137.03" width="335.13" height="268.17"/>
+          </g>
+        </g>
+        <g>
+          <polygon class="cls-13" points="360.29 261.86 310.58 311.39 349.28 350.02 466.67 350.06 475.29 358.86 458.54 374.98 342.63 374.96 312.06 405.66 473.29 405.7 519.37 359.43 480.16 320.38 364.84 320.4 353.98 309.32 371.13 292.38 489.14 292.36 519.49 261.8 360.29 261.86"/>
+          <g class="cls-12">
+            <rect class="cls-13" x="310.58" y="261.8" width="208.91" height="143.89"/>
+          </g>
+        </g>
+      </g>
+      <g>
+        <text class="cls-14" transform="translate(606.37 267.39)"><tspan class="cls-2" x="0" y="0">C</tspan><tspan class="cls-6" x="132.7" y="0">L</tspan><tspan class="cls-3" x="235.44" y="0">O</tspan><tspan class="cls-1" x="371.17" y="0">UDSH</tspan><tspan class="cls-7" x="875.05" y="0">O</tspan><tspan class="cls-1" x="1007.87" y="0">T</tspan><tspan x="1120.87" y="0">S</tspan></text>
+        <text class="cls-15" transform="translate(892.69 358.91)"><tspan class="cls-10" x="0" y="0">T</tspan><tspan class="cls-5" x="49.58" y="0">ECHN</tspan><tspan class="cls-9" x="275.56" y="0">O</tspan><tspan class="cls-8" x="336.08" y="0">L</tspan><tspan class="cls-4" x="380.8" y="0">OG</tspan><tspan class="cls-11" x="501.71" y="0">I</tspan><tspan class="cls-4" x="534.56" y="0">E</tspan><tspan x="584.37" y="0">S</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
