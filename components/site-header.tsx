@@ -15,20 +15,16 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur supports-[backdrop-filter]:bg-background/70">
-      <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <a href="#top" className="flex items-center gap-2.5" aria-label="CloudShots Technologies home">
-          <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary text-primary-foreground">
-            <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-          </span>
-          <span className="flex flex-col leading-none">
-            <span className="font-heading text-base font-bold tracking-tight text-foreground">
-              CloudShots
-            </span>
-            <span className="text-[0.65rem] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-              Technologies
-            </span>
-          </span>
-        </a>
+      <div className="flex items-center">
+      <img 
+        <img 
+        src="/Logos/03_LOGO_SYSTEM/01_Horizontal/Transparent/cloudshots-horizontal-light-background-500x160-desktop-header-logo-white-bg-500-160.png" 
+        alt="CloudShots Technologies" 
+        className="h-10 w-auto object-contain"
+      />
+    </div>
+      <span className="flex h-9 w-9 items-center justify-center rounded-md bg-primary text-primary-foreground">
+
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
           {navLinks.map((link) => (
